@@ -1,0 +1,42 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --navy: #0D1B3E;
+  --navy-light: #1A2F5E;
+  --gold: #C8952A;
+  --gold-light: #E8B84B;
+  --white: #FFFFFF;
+  --bg: #F4F6FB;
+  --surface: #FFFFFF;
+  --border: #E2E8F0;
+  --text: #1A1A2E;
+  --text-mid: #475569;
+  --text-light: #94A3B8;
+  --high: #DC2626;
+  --high-bg: #FEF2F2;
+  --medium: #D97706;
+  --medium-bg: #FFFBEB;
+  --low: #16A34A;
+  --low-bg: #F0FDF4;
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --radius: 8px;
+  --shadow: 0 1px 3px rgba(13,27,62,0.08), 0 4px 12px rgba(13,27,62,0.06);
+  --shadow-lg: 0 4px 20px rgba(13,27,62,0.12);
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+input, textarea, select, button {
+  font-family: var(--font-body);
+}
